@@ -1,0 +1,40 @@
+//Первое задание
+public class Calculator
+{
+    // Публичный метод с возвращаемым значением int
+    // Доступен из любого места программы
+    public int AddNumbers(int a, int b)
+    {
+        return a + b;
+    }
+    
+    // Приватный метод с возвращаемым значением string
+    // Доступен только внутри этого класса
+    private string GetCalculationInfo(string operation, int result)
+    {
+        return $"Операция: {operation}, Результат: {result}";
+    }
+    
+    // Публичный метод, который использует приватный метод
+    public string CalculateAndGetInfo(int x, int y)
+    {
+        int sum = AddNumbers(x, y);
+        return GetCalculationInfo("сложение", sum);
+    }
+}
+
+
+
+
+
+
+
+
+// Второе задание
+public class user
+{
+    public string name;
+    public string last_name;
+    public int age;
+    public string sex;
+}
